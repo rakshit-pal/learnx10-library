@@ -1,20 +1,26 @@
-<!-- Animated Gradient Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:06B6D4&height=200&section=header&text=LearnX10%20Library&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Free%20Digital%20Library%20%26%20Gamified%20Learning%20Ecosystem&descAlignY=62&descSize=16" width="100%" />
-</p>
-
-<!-- Action Buttons -->
+<!-- Self-Hosted Animated Hero Banner -->
 <p align="center">
   <a href="https://learnx10library.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_Launch_LearnX10_Library-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://learnx10test.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/⚡_Try_JEE_CBT_Test_Series-6366F1?style=for-the-badge&logo=googleclassroom&logoColor=white" />
+    <img src="./banner.svg" alt="LearnX10 Library Banner" width="100%" />
   </a>
 </p>
 
+<!-- Primary Action Buttons -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Built_At-Age_14-10B981?style=flat-square" />
+  <a href="https://learnx10library.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_WEBSITE-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://learnx10test.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/⚡_TRY_JEE_CBT_TESTS-6366F1?style=for-the-badge&logo=googleclassroom&logoColor=white" />
+  </a>
+  <a href="https://github.com/rakshit-pal" target="_blank">
+    <img src="https://img.shields.io/badge/👨‍💻_DEVELOPER_PROFILE-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<!-- Quick Status Badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Built_At-Age_14_(Vibe_Coding)-10B981?style=flat-square" />
   <img src="https://img.shields.io/badge/Status-Live_in_Production-0EA5E9?style=flat-square" />
   <img src="https://img.shields.io/badge/Access-100%25_Free_for_Students-F59E0B?style=flat-square" />
   <img src="https://img.shields.io/badge/Auth_%26_DB-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
@@ -22,56 +28,66 @@
 
 ---
 
-### Live Website Preview *(Click to Open)*
+## 🖥️ Live Website Preview *(Click to Launch)*
 
 <p align="center">
   <a href="https://learnx10library.vercel.app" target="_blank">
-    <img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Flearnx10library.vercel.app?w=1200&h=700" alt="LearnX10 Library Live Homepage Preview" width="90%" style="border-radius: 10px;" />
+    <img src="./preview.png" alt="LearnX10 Library Live Homepage Preview" width="95%" />
   </a>
 </p>
 
-> 💡 *Click the preview above to visit **[learnx10library.vercel.app](https://learnx10library.vercel.app)** live.*
+<p align="center">
+  <sub>👆 Click the preview above to open <b><a href="https://learnx10library.vercel.app">learnx10library.vercel.app</a></b> live in your browser.</sub>
+</p>
 
 ---
 
-### Our Story & Mission
+## ✨ Our Story & Mission
 
-**LearnX10 Foundation** was built on a simple belief: **every student deserves access to quality study materials, regardless of their financial background.**
+> **"Learning should never be blocked by a paywall."**
 
-Started at the **age of 14** using modern AI-assisted engineering (*vibe coding*) and full-stack web tools, what began as a small effort to help classmates find free notes has grown into a complete, paywall-free educational ecosystem serving students preparing for **Class 10–12 Boards, JEE, and NEET**.
-
----
-
-### Everything LearnX10 Offers
-
-| Feature | How It Works |
-| :--- | :--- |
-| **📚 Free Digital Library** | Structured catalog of books, revision notes, reference guides, and PYQs for **Class 10–12, JEE & NEET** — searchable and unlockable using earned XP or a quick verification step. |
-| **🎮 Gamified XP Economy** | Full student engagement engine where users earn **XP** through **daily streaks, interactive quizzes, a reward spin wheel, GP verification tasks, and referrals**. |
-| **🔐 Secure User Accounts** | Powered by **Supabase Authentication & Database** to securely manage student sign-ups, persistent XP balances, unlocked resources, and daily streak records. |
-| **⚡ Seamless CBT Test Ecosystem** | Directly connects to **[LearnX10 Test](https://learnx10test.vercel.app/)** for full-length JEE Main, JEE Advanced, and Class 10–12 CBT mock tests with AI tutor support. |
-| **📩 Student Resource Requests** | Built-in resource request workflow allowing students to request missing books or notes directly from the platform. |
+**LearnX10 Foundation** was built on a simple belief: every student deserves access to quality study materials, regardless of their financial background. Started at **age 14** using modern AI-assisted development (*vibe coding*) and full-stack web engineering, what began as a small effort to help classmates find free notes has grown into a complete educational ecosystem serving students preparing for **Class 10–12 Boards, JEE, and NEET**.
 
 ---
 
-### System Architecture & Tech Stack
+## 🚀 Everything LearnX10 Offers
 
-```text
-Student Browser (Mobile / Desktop)
-        │
-        ▼
-┌───────────────────────────────────────────┐
-│   Frontend UI (Next.js / React / CSS)     │
-│  • Digital Library & Live Search          │
-│  • XP Dashboard, Spin Wheel & Streaks     │
-│  • Resource Request & Showcase Modules    │
-└───────────────┬───────────────────────────┘
-                │
-       ┌────────┴────────┐
-       ▼                 ▼
-┌──────────────┐  ┌─────────────────────────┐
-│   Supabase   │  │  Verification & Utils   │
-│ • User Auth  │  │ • GP Links Vault Flow   │
-│ • XP & Data  │  │ • EmailJS / Requests    │
-│ • Row Rules  │  │ • Vercel Edge Hosting   │
-└──────────────┘  └─────────────────────────┘
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 Free Digital Library</h3>
+      <p>Structured library of books, revision notes, reference guides, and PYQs for <b>Class 10–12, JEE &amp; NEET</b> — searchable in real time and unlockable with earned XP or a quick verification step.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 Gamified XP Economy</h3>
+      <p>Interactive reward system where students earn <b>XP</b> through <b>daily streaks, quizzes, a reward spin wheel, GP verification tasks, and referrals</b> to unlock resources completely free.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 Secure User Accounts</h3>
+      <p>Powered by <b>Supabase Authentication &amp; Database</b> to securely handle student logins, persistent XP wallets, unlocked library items, and streak tracking.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ JEE &amp; Board CBT Test Series</h3>
+      <p>Seamlessly connected to <b><a href="https://learnx10test.vercel.app/">LearnX10 Test</a></b> — offering full-length JEE Main, JEE Advanced, and Class 10–12 PYQs in a real CBT exam interface with AI tutor support.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart LR
+    A["🌐 Student Browser<br/>Mobile & Desktop"] --> B["⚡ Next.js + React UI<br/>Library, Search, XP Spin Wheel"]
+    B --> C["🔐 Supabase Backend<br/>Auth, User Profiles & XP DB"]
+    B --> D["🎟️ Resource Vault<br/>GP Verification & Requests"]
+    B --> E["🧪 LearnX10 Test<br/>JEE & Board CBT Platform"]
+
+    style A fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#F8FAFC
+    style B fill:#1E293B,stroke:#06B6D4,stroke-width:2px,color:#F8FAFC
+    style C fill:#064E3B,stroke:#3ECF8E,stroke-width:2px,color:#ECFDF5
+    style D fill:#312E81,stroke:#818CF8,stroke-width:2px,color:#EEF2FF
+    style E fill:#1E1B4B,stroke:#6366F1,stroke-width:2px,color:#EEF2FF
