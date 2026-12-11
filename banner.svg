@@ -1,0 +1,94 @@
+svg_content = """<svg viewBox="0 0 1200 320" width="1200" height="320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#082F49"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <linearGradient id="neonBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#6366F1;#10B981;#06B6D4" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#6366F1">
+        <animate attributeName="stop-color" values="#6366F1;#10B981;#06B6D4;#6366F1" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#06B6D4;#6366F1;#38BDF8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="84%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="devGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Container -->
+  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#devGrid)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#glowLeft)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="18" fill="url(#glowRight)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Animated Top Accent Beam -->
+  <rect x="0" y="0" width="1200" height="5" rx="2" fill="url(#neonBar)"/>
+
+  <!-- Live Status Pill -->
+  <rect x="415" y="34" width="370" height="32" rx="16" fill="#0F172A" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="439" cy="50" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="610" y="55" text-anchor="middle" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">
+    LIVE IN PRODUCTION  •  BUILT AT AGE 14
+  </text>
+
+  <!-- Main Title -->
+  <text x="600" y="142" text-anchor="middle" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="64" font-weight="800" letter-spacing="-1">
+    LearnX10 Library
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="185" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500">
+    Free Digital Library, Gamified XP Economy &amp; Exam Prep Ecosystem
+  </text>
+
+  <!-- Feature Glass Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+    <rect x="150" y="226" width="195" height="38" rx="10" fill="#1E293B" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.3"/>
+    <text x="247.5" y="250" fill="#E0F2FE">Next.js &amp; React</text>
+
+    <rect x="365" y="226" width="195" height="38" rx="10" fill="#1E293B" fill-opacity="0.85" stroke="#3ECF8E" stroke-opacity="0.35"/>
+    <text x="462.5" y="250" fill="#D1FAE5">Supabase Auth</text>
+
+    <rect x="580" y="226" width="245" height="38" rx="10" fill="#1E293B" fill-opacity="0.85" stroke="#818CF8" stroke-opacity="0.35"/>
+    <text x="702.5" y="250" fill="#E0E7FF">Class 10–12 • JEE • NEET</text>
+
+    <rect x="845" y="226" width="205" height="38" rx="10" fill="#1E293B" fill-opacity="0.85" stroke="#FBBF24" stroke-opacity="0.35"/>
+    <text x="947.5" y="250" fill="#FEF3C7">100% Paywall-Free</text>
+  </g>
+
+  <!-- Animated Bottom Accent Beam -->
+  <rect x="0" y="315" width="1200" height="5" rx="2" fill="url(#neonBar)"/>
+</svg>
+"""
+
+with open("banner.svg", "w", encoding="utf-8") as f:
+    f.write(svg_content)
+
+print("banner.svg generated successfully.")
